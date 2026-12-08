@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS dropdown-navbar</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #f0f4f8; }
+  nav { background: #2c3e50; }
+  nav ul { list-style: none; display: flex; }
+  nav > ul > li { position: relative; }          /* anchor for the dropdown */
+  nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+  }
+  nav a:hover, li.active > a { background: #e74c3c; }
+  /* Dropdown menu: hidden by default */
+  .dropdown {
+    display: none;
+    position: absolute;       /* positions it under the parent item */
+    top: 100%; left: 0;
+    min-width: 200px;
+    background: #34495e;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 10;
+  }
+  .dropdown a { padding: 12px 16px; }
+  /* Show it on hover - pure CSS */
+  li:hover .dropdown { display: block; }
+
+  main { max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+  main h1 { margin-bottom: 12px; }
+  main p  { line-height: 1.7; }
+</style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="profile.html">Home</a></li>
+      <li>
+        <a href="#">Pages ▾</a>
+        <div class="dropdown">
+          <a href="profile.html">1. Profile Page</a>
+          <a href="responsive-flexbox.html">2. responsive-flexbox</a>
+          <a href="product-grid.html">3. product-grid</a>
+          <a href="dropdown-navbar.html">4. dropdown-navbar</a>
+          <a href="themed-login-card.html">5. themed-login-card</a>
+          <a href="box-model-diagrams.html">6. box-model-diagrams</a>
+        </div>
+      </li>
+      <li><a href="themed-login-card.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>My Web Dev Showcase</h1>
+    <p>Hover over <strong>Pages</strong> in the navbar above to jump to any
+       of the six exercises. Every page must sit in the same folder as this
+       file for the links to work.</p>
+  </main>
+</body>
+</html>

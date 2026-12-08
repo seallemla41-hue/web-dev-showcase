@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Profile</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #f0f4f8;
+         min-height: 100vh; padding-bottom: 60px; }
+  header {
+    background: linear-gradient(90deg, #1abc9c, #3498db);
+    color: white; text-align: center; padding: 50px 0 70px;
+  }
+  .card {
+    width: 320px; background: white; border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    text-align: center; padding: 30px 25px; margin: -50px auto 0;
+  }
+  .card img {
+    width: 120px; height: 120px; border-radius: 50%;
+    object-fit: cover; border: 4px solid #1abc9c;
+  }
+  .card h2 { margin: 15px 0 5px; color: #333; }
+  .card p { color: #777; font-size: 14px; line-height: 1.6; }
+  footer {
+    position: fixed; left: 0; bottom: 0; width: 100%;
+    background: #2c3e50; color: white; text-align: center; padding: 15px 0;
+  }
+</style>
+</head>
+<body>
+  <header><h1>Web Dev Class Showcase</h1></header>
+  <main>
+    <div class="card">
+      <!-- Tries seal.jpg first; if it can't load, falls back to seal.png -->
+      <img src="seal.jpg" alt="Profile photo"
+           onerror="this.onerror=null; this.src='seal.png';">
+      <h2>Seal Lemla</h2>
+      <p>Student in Web Programming 2. I love building clean,
+         responsive websites with HTML and CSS.</p>
+    </div>
+  </main>
+  <footer>Footer fixed at the bottom</footer>
+</body>
+</html>

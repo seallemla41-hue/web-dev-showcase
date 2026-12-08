@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Themed Login Card</title>
+<style>
+  /* ============================================
+     CHANGE THEME HERE ONLY - everything else
+     in the file keeps working unchanged.
+     Try swapping these two blocks!
+     ============================================ */
+  :root {
+    --primary: #8e44ad;
+    --primary-dark: #732d91;
+    --bg: #f5eef8;
+    --card-bg: #ffffff;
+    --text: #333333;
+  }
+  /* Dark theme - just uncomment this and comment the block above:
+  :root {
+    --primary: #00cec9;
+    --primary-dark: #01a3a4;
+    --bg: #2d3436;
+    --card-bg: #3d4548;
+    --text: #dfe6e9;
+  } */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  .login-card {
+    background: var(--card-bg);
+    color: var(--text);
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    width: 320px;
+    text-align: center;
+  }
+  .login-card h2 { margin-bottom: 20px; }
+  .login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  .login-card button {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  .login-card button:hover { background: var(--primary-dark); }
+</style>
+</head>
+<body>
+  <div class="login-card">
+    <h2>Login</h2>
+    <form>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign In</button>
+    </form>
+  </div>
+</body>
+</html>
